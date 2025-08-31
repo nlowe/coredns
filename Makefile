@@ -1,6 +1,6 @@
 # Makefile for building CoreDNS
 GITCOMMIT?=$(shell git describe --dirty --always)
-BINARY:=coredns
+BINARY?=coredns
 SYSTEM:=
 CHECKS:=check
 BUILDOPTS?=-v
